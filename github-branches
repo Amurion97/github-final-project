@@ -1,0 +1,8 @@
+$ git branch -a -vv
+* bug-fix-revert                34b0dea [origin/bug-fix-revert] Revert "Fix typo in footer"
+  bug-fix-typo                  e8627d6 [origin/bug-fix-typo] Fix typo in footer
+  main                          e8627d6 [origin/main] Fix typo in footer
+  remotes/origin/HEAD           -> origin/main
+  remotes/origin/bug-fix-revert 34b0dea Revert "Fix typo in footer"
+  remotes/origin/bug-fix-typo   e8627d6 Fix typo in footer
+  remotes/origin/main           e8627d6 Fix typo in footer
